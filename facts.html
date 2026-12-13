@@ -1,0 +1,133 @@
+<html>
+<head>
+    <title>Shrek - Баримт</title>
+    <style>
+        body{
+            background-color: #e5edcf;
+            color: #314623;
+            font-family: Arial;
+        }
+        .sec1{
+            display: grid;
+            grid-template-areas:
+                "nav header header header"
+                "sidebar hero hero hero"
+                "sidebar card1 card2 card3"
+                "footer footer footer footer";
+            grid-template-columns: 1fr 1.3fr 1.3fr 1.3fr;
+            grid-template-rows: 70px 170px 300px 65px;
+            gap: 12px;
+            padding: 15px;
+        }
+        .sec1 div{
+            background-color: #f9f7e6;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .sec1 div.nav{
+            grid-area: nav;
+            background-color: #829c45;
+            color: white;
+        }
+        .sec1 div.header{
+            grid-area: header;
+            background-color: #354e26;
+            display: flex;
+            justify-content: center;
+        }
+        .sec1 div.sidebar{
+            grid-area: sidebar;
+            background-color: #607c37;
+            color: white;
+        }
+        .sec1 div.hero{
+            grid-area: hero;
+            background-color: #a8c45e;
+        }
+        .sec1 div.card1{
+            grid-area: card1;
+        }
+        .sec1 div.card2{
+            grid-area: card2;
+            background-color: #f1e5b5;
+        }
+        .sec1 div.card3{
+            grid-area: card3;
+        }
+        .sec1 div.footer{
+            grid-area: footer;
+            background-color: #354e26;
+            color: white;
+        }
+        img{
+            width: 85%;
+            height: 150px;
+            object-fit: cover;
+            margin-top: 18px;
+            border-radius: 15px;
+        }
+        h1{
+            font-size: 40px;
+        }
+        p{
+            margin: 15px;
+        }
+        a{
+            text-decoration: none;
+            padding: 25px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="sec1">
+
+    <div class="nav">
+        <h2>SHREK</h2>
+    </div>
+
+    <div class="header">
+        <a href="index.html">Нүүр</a>
+        <a href="characters.html">Дүрүүд</a>
+        <a href="story.html">Үйл явдал</a>
+        <a href="facts.html">Баримт</a>
+    </div>
+
+    <div class="sidebar">
+        <h2>Мэдээлэл</h2>
+        <p>2001 он</p>
+        <p>89 минут</p>
+        <p>DreamWorks</p>
+        <p>Oscar 2002</p>
+    </div>
+
+    <div class="hero">
+        <h1>Сонирхолтой баримтууд</h1>
+        <p>Shrek киноны тухай сонирхолтой гурван баримт.</p>
+    </div>
+
+    <div class="card1">
+        <img src="https://res.cloudinary.com/jerrick/image/upload/c_scale,f_jpg,q_auto/tkamq4sjz7gnfbwt43sk.jpg" referrerpolicy="no-referrer">
+        <h2>2001 он</h2>
+        <p>Shrek кино 2001 онд анх үзэгчдийн хүртээл болсон.</p>
+    </div>
+
+    <div class="card2">
+        <img src="https://klike.net/uploads/posts/2022-08/1659335430_1.jpg" referrerpolicy="no-referrer">
+        <h2>Дуу оруулалт</h2>
+        <p>Илжигийн дүрд Eddie Murphy дуу оруулсан.</p>
+    </div>
+
+    <div class="card3">
+        <img src="https://akns-images.eonline.com/eol_images/Entire_Site/2021417/rs_1024x759-210517114032-1024-Shrek-Chris-Farley-3.jpg" referrerpolicy="no-referrer">
+        <h2>Оскарын шагнал</h2>
+        <p>2002 онд шилдэг хүүхэлдэйн киноны Оскарын шагнал хүртсэн.</p>
+    </div>
+
+    <div class="footer">
+        <p>Shrek | Тэмүүжин | 2026</p>
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<html>
+<head>
+    <title>Shrek - Үйл явдал</title>
+    <style>
+        body{
+            background-color: #e5edcf;
+            color: #314623;
+            font-family: Arial;
+        }
+        .sec1{
+            display: grid;
+            grid-template-areas:
+                "nav header header header"
+                "sidebar hero hero hero"
+                "sidebar card1 card2 card3"
+                "footer footer footer footer";
+            grid-template-columns: 1fr 1.3fr 1.3fr 1.3fr;
+            grid-template-rows: 70px 170px 300px 65px;
+            gap: 12px;
+            padding: 15px;
+        }
+        .sec1 div{
+            background-color: #f9f7e6;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .sec1 div.nav{
+            grid-area: nav;
+            background-color: #829c45;
+            color: white;
+        }
+        .sec1 div.header{
+            grid-area: header;
+            background-color: #354e26;
+            display: flex;
+            justify-content: center;
+        }
+        .sec1 div.sidebar{
+            grid-area: sidebar;
+            background-color: #607c37;
+            color: white;
+        }
+        .sec1 div.hero{
+            grid-area: hero;
+            background-color: #a8c45e;
+        }
+        .sec1 div.card1{
+            grid-area: card1;
+        }
+        .sec1 div.card2{
+            grid-area: card2;
+            background-color: #f1e5b5;
+        }
+        .sec1 div.card3{
+            grid-area: card3;
+        }
+        .sec1 div.footer{
+            grid-area: footer;
+            background-color: #354e26;
+            color: white;
+        }
+        img{
+            width: 85%;
+            height: 150px;
+            object-fit: cover;
+            margin-top: 18px;
+            border-radius: 15px;
+        }
+        h1{
+            font-size: 40px;
+        }
+        p{
+            margin: 15px;
+        }
+        a{
+            text-decoration: none;
+            padding: 25px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="sec1">
+
+    <div class="nav">
+        <h2>SHREK</h2>
+    </div>
+
+    <div class="header">
+        <a href="index.html">Нүүр</a>
+        <a href="characters.html">Дүрүүд</a>
+        <a href="story.html">Үйл явдал</a>
+        <a href="facts.html">Баримт</a>
+    </div>
+
+    <div class="sidebar">
+        <h2>Үйл явдал</h2>
+        <p>Аяллын эхлэл</p>
+        <p>Гүнжийг аврах</p>
+        <p>Нөхөрлөл</p>
+        <p>Жинхэнэ хайр</p>
+    </div>
+
+    <div class="hero">
+        <h1>Шрекийн адал явдал</h1>
+        <p>Шрек өөрийн намаг газраа эргүүлэн авахын тулд аялалд гардаг.</p>
+    </div>
+
+    <div class="card1">
+        <img src="https://4.bp.blogspot.com/-k5O1L0GoT74/UmH5GtrjnfI/AAAAAAAANqw/sxPntiJGHog/s1600/4.jpg" referrerpolicy="no-referrer">
+        <h2>Аяллын эхлэл</h2>
+        <p>Шрек Илжигтэй танилцаж, хамтдаа аялалд гарна.</p>
+    </div>
+
+    <div class="card2">
+        <img src="https://i.ytimg.com/vi/UvSGGd3ewFI/hqdefault.jpg" referrerpolicy="no-referrer">
+        <h2>Гүнжийг аврах</h2>
+        <p>Тэд Фиона гүнжийг луугаас авардаг.</p>
+    </div>
+
+    <div class="card3">
+        <img src="https://i.ytimg.com/vi/a3bI7kbVBwM/hqdefault.jpg" referrerpolicy="no-referrer">
+        <h2>Жинхэнэ хайр</h2>
+        <p>Шрек болон Фиона бие биедээ дурлаж, гэрлэдэг.</p>
+    </div>
+
+    <div class="footer">
+        <p>Shrek | Тэмүүжин | 2026</p>
+    </div>
+
+</div>
+</body>
+</html>
